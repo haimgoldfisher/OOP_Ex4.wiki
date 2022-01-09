@@ -2,6 +2,8 @@
 
 @ Or Yitshak & Haim Goldfisher
 
+# Welcome to the Object Oriented Programming Ex4 WIKI
+
 ### Things we'd like to expand on in the wiki pages:
 
 1. **Code structure and classes:** In this section we would like to analyze the structure of the code. That is, explain how it is arranged in a way that will be easy to understand, as well as how it is logically arranged in the classes. In addition, we would like to deepen the way our algorithm works. That is, what are its advantages, its disadvantages, things we managed to do and thing we didn't. We would also like to talk about things that we think can be improved in order to improve the way we write code in the future. It is important to mention that in this section we are mainly interested in focusing on the structure and less down to the details. There is another section where we will talk about performance.
