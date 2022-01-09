@@ -1,1 +1,1 @@
-# Code Structure
+# Code Structure, Classes and Algorithms
